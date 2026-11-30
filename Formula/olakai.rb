@@ -5,21 +5,21 @@
 class Olakai < Formula
   desc "Olakai CLI for AI observability and coding agent monitoring"
   homepage "https://olakai.ai"
-  version "1.0.1"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://get.olakai.ai/cli/releases/go-v1.0.1/olakai_1.0.1_darwin_amd64.tar.gz"
-      sha256 "7270ffbb882aa68f8e9693c875d5ef9a146ed2cc4197011fc2c17e7261693690"
+      url "https://get.olakai.ai/cli/releases/go-v1.1.0/olakai_1.1.0_darwin_amd64.tar.gz"
+      sha256 "d34b886c4df09e6867063c22f38304e1192ba987d669dc2b04a0a17f3eaea370"
 
       define_method(:install) do
         bin.install "olakai"
       end
     end
     if Hardware::CPU.arm?
-      url "https://get.olakai.ai/cli/releases/go-v1.0.1/olakai_1.0.1_darwin_arm64.tar.gz"
-      sha256 "211b2c40ac393e3c38fe29f0a60733d75e6a6e9ab162482f6af233e94398e67a"
+      url "https://get.olakai.ai/cli/releases/go-v1.1.0/olakai_1.1.0_darwin_arm64.tar.gz"
+      sha256 "01ac2ad9180c903458a3ae8942e587d69de064fd1d2619b5a6bae33b22b8d8a4"
 
       define_method(:install) do
         bin.install "olakai"
@@ -29,15 +29,15 @@ class Olakai < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://get.olakai.ai/cli/releases/go-v1.0.1/olakai_1.0.1_linux_amd64.tar.gz"
-      sha256 "86f81cd8811427349d4b20c8496cced4a7f8c534ca6803bc94746550119fa26a"
+      url "https://get.olakai.ai/cli/releases/go-v1.1.0/olakai_1.1.0_linux_amd64.tar.gz"
+      sha256 "3a7791d271b3d16494e6209b0e0fbf360372265c4d5c87db35cebadd9090cd0d"
       define_method(:install) do
         bin.install "olakai"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://get.olakai.ai/cli/releases/go-v1.0.1/olakai_1.0.1_linux_arm64.tar.gz"
-      sha256 "2bdcb7c46746869e3b05ea6df7f30039915c830e59b14949feef03b3e328bfa7"
+      url "https://get.olakai.ai/cli/releases/go-v1.1.0/olakai_1.1.0_linux_arm64.tar.gz"
+      sha256 "f00fab20b95838aa2b1d113134a6df544951b6affcdf4f9d203bd37995e677ff"
       define_method(:install) do
         bin.install "olakai"
       end
